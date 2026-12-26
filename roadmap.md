@@ -1,0 +1,79 @@
+# Roadmap — Seu Gestor
+
+- [x] Telas do funcionário e do gestor com demonstração identificada
+- [x] Login individual, conta do dono como gestor e controle de acesso
+- [x] Salvar tarefas diárias, fotos, avisos, temperaturas, compras, faltas, estrelas e escala no Lovable Cloud
+- [x] Cadastrar funcionários e vincular conta ao e-mail por convite
+- [x] Verificar login, salvamento após recarregar, fotos, isolamento entre equipes, restrições do funcionário e telas no celular
+- [ ] Enviar convites reais pelo endereço publicado — ainda não testado
+- [x] Consultar as duas planilhas da loja e definir os campos de compras
+- [x] Criar espaços e controles para guardar e consultar os dados de compras
+- [x] Importar os dados confirmados e verificar salvamento e acesso
+- [x] Importar TODOS ENVIADOS como pagamentos, sem classificar automaticamente como compras
+- [x] Consultar a terceira planilha de compras e evitar sobreposição de registros
+- [x] Vendas e recebimentos: lugar, botões e importação de todas as abas, sem repetir
+- [x] Outras despesas separadas das compras
+- [x] Clientes (a partir dos recebimentos) e estoque
+- [x] Primeiro arquivo Excel (blocos de compras) importado
+- [x] Cadeia de blocos (blockchain) validando pagamentos de compras e despesas, com botão de verificação
+- [x] Visão simplificada (resumo) e detalhada
+- [x] Importar todos os dados das planilhas na conta do dono e conferir totais
+- [x] Conferir o app funcionando e publicar online (pedido do dono)
+- [ ] Classificar os pagamentos e recebimentos importados como compra, despesa ou venda — depende do dono, registro a registro
+- [x] Enviar extratos das maquininhas (Stone e PagBank): ler, guardar vendas e compras e separar despesas
+- [ ] Separar os pagamentos já guardados em compras e despesas — botão pronto, depende do dono conferir e confirmar
+- [x] Compras com data e produto que entram no estoque (formulário, importação e histórico por produto)
+- [x] Conferir a planilha do histórico de compras (FINISH2024 completa) contra o que já está guardado e incluir o que faltar
+- [x] Faltas e atrasos: anexar PDF, fotos, exames e comprovantes de horas, com anotações e horários
+- [x] Tarefas: mostrar quem deu a tarefa (chefe, gerente ou superior), lista para execução, confirmar conclusão com horário e tempo gasto; mostrar isso em Fotos para conferir
+- [x] Painel (dashboard) do gestor com os números de cada setor: equipe, tarefas, fotos, avisos, temperaturas, pedidos, faltas, estrelas, vendas, compras e despesas, clientes, estoque e validação
+- [x] Página inicial explicativa com "Entrar como Gestor" e "Entrar como Associado" e todas as funções por categoria; "funcionário" passou a se chamar "associado"
+- [x] Venda no balcão (PDV) com vários pagamentos, desconto, troco, recibo e baixa no estoque
+- [x] Caixa: abrir, sangria, suprimento e fechar com conferência — fechamento ainda não conferido no navegador
+- [x] Fiado: dívidas por cliente e recebimento
+- [x] Orçamentos: criar, recusar e transformar em venda — orçamento virando venda ainda não conferido no navegador
+- [x] Relatórios de vendas e planilhas para a contabilidade, com comissão por vendedor — ainda não conferidos no navegador
+- [ ] Demais funções da Nex/Nextar ainda não feitas: contas a pagar com vencimento, etiquetas, catálogo online com pedidos, kit/combo, fidelidade, devoluções, entrada de estoque por XML, venda feita pelo associado, controle de mesas, ordem de serviço, leitor de código de barras
+- [ ] Notas fiscais (NF-e, NFC-e, SPED) — o dono pediu a emissão em 21/12/2026; depende dele: CNPJ e dados fiscais da empresa, certificado digital A1 e a chave de um serviço pago de emissão de notas. Até lá, relatórios para o contador
+- [x] Modo computador: menu lateral por categoria e botões rápidos, como no Equipe na Mão
+- [x] Funções novas do Equipe na Mão: feedbacks e apontamentos, mensagens para a gestão, holerites e documentos, avaliações e metas, férias e banco de horas, saúde e emergência, fichas técnicas, treinamentos e momentos da equipe
+- [ ] Equipe na Mão, ainda não feito: tarefas com dias da semana e pausa, tarefas extras, grade semanal da escala com horas, empréstimos e descontos, bonificações em dinheiro, assinatura eletrônica de documentos
+- [x] Funções do Nano ERP (nanoweb): vendas de hoje com meta do dia e movimento por hora; ramo da empresa
+- [ ] Nano ERP, ainda não feito: várias lojas, Pix e TEF no caixa, boletos, autoatendimento, delivery, etiqueta de balança, relatórios personalizados
+- [x] Assinatura: Premium por R$ 49,90 por mês e versão grátis sem prazo para até 3 associados (em modo de teste)
+- [ ] Assinatura de verdade: depende do dono concluir a ativação na aba Pagamentos; confirmação automática do pagamento só pôde ser conferida por simulação
+- [ ] Pendência da venda no balcão: cancelar venda fiado que já foi paga em parte deixa o cliente com crédito
+- [x] Acessos ao app: visitas por dia e por pessoa, separando gestores e associados, com último acesso
+- [x] Botão "PDV vendas" no painel do gestor, abrindo a página de gestão de vendas em outra aba
+- [x] Lucro e CMV por produto: custo, preço, lucro bruto, margem, markup e CMV de cada produto, com faturamento por semana e por mês
+- [x] Do PDV externo (seu-gestor-pdv): código de barras, desconto em %, mesas e comandas, limite e bloqueio de fiado, contagem de cédulas no fechamento, reajuste de preços, preço pelo markup, parados no estoque
+- [ ] Do PDV externo, ainda não feito: combos (kits), troca ou devolução com crédito da loja, grade de produtos por categoria na venda, metas de venda por associado, emissão de NFC-e
+- [x] Calculadoras do gestor (LTQ): custo de associado CLT, distribuição de lucros, diagnóstico de pró-labore, impostos do MEI e do Simples, juros compostos
+- [x] Reforma tributária — produtos: consulta dos 10.516 códigos NCM da planilha enviada em 22/12/2026 (CBS, IBS, Imposto Seletivo, o que conferir), NCM em cada produto do estoque e novos impostos nas compras e nas vendas — a soma nas compras ainda não foi conferida no navegador
+- [x] Reforma tributária — serviços: consulta dos 997 serviços (item × NBS) da planilha enviada em 22/12/2026 e lista de terceirizados da empresa com CBS e IBS por mês
+- [ ] Reforma tributária, ainda não feito: abas de combustíveis, calculadora de veículos, tabela cClassTrib completa e hipóteses de enquadramento por comprador; regras do Simples Nacional e créditos
+- [x] Entrada de notas fiscais em XML (uma ou várias de uma vez): produtos com NCM, categoria, custo, preço de venda pelo markup e imposto (CBS + IBS) de cada um pelo NCM; NCM, categoria e markup em lote; a mesma nota não entra duas vezes
+- [x] Do Bling: curva ABC, previsão de estoque (dias que o estoque dura), sugestão de compras e produtos sem movimentação — a sugestão com quantidade a comprar ainda não foi conferida no navegador
+- [ ] Bling (bling.com.br): analisar as ferramentas e incluir as que couberem, ou ligar a API do Bling ao projeto para pesquisa (pedido de 22/12/2026)
+- [ ] Bling — lista enviada em 22/12/2026. Vendas e clientes: mensal, diário, pedidos de venda, venda por vendedor, venda por canal, metas, novos x recorrentes, atividade da carteira, marketplaces, margem por pedido, margem por SKU. Produtos e estoque: estoque, previsão de estoque, sugestão de compras, sem movimentação, curva ABC. Cadastros: produtos, clientes e fornecedores, vendedores, funcionários, contas financeiras, categorias financeiras, formas de pagamento, categorias de produtos, listas de preços. Gestão: anúncios, pedidos de venda, notas de saída, NFC-e, frente de caixa, importar pedidos, propostas comerciais, relatório avançado. Logística: postagem, reversa, checkout de pedidos, etiquetas, envios. Serviços: contratos, ordens de serviço, CT-e, notas de serviço, cobranças, relatórios
+- [ ] Bling — gestão financeira (lista de 22/12/2026): caixas e bancos, contas a pagar, contas a receber, remessas e retornos, ficha financeira, comissões, controle de caixa, faturamento agrupado; tributos e contabilidade: DAS MEI, GNRE e DARE-SP, espaço do contador
+- [ ] Bling — compras e estoque (lista de 22/12/2026): pedidos de compra, notas fiscais de entrada, fornecedores, sugestão de compras, check-in de recebimentos, lançamentos de estoque, conferência de estoque
+- [ ] Ligar o Seu Gestor à conta do Bling — não há ligação pronta; depende do dono criar um aplicativo na área de desenvolvedores do Bling e informar as credenciais. do dono (ele confirmou em 22/12/2026 que tem conta) para consultar produtos, pedidos e notas
+- [x] Coleta direta do Google Analytics com o identificador do fluxo fornecido pelo dono: visualização enviada e aceita pelo Google na prévia; aguarda publicação para valer em gestorseu.com
+- [x] Serviços conectados (pedido de 22/12/2026): tela nova do gestor para consultar, ver e produzir com as contas ligadas nos conectores — Gmail, Google Planilhas, Drive, Agenda, Documentos, Search Console
+- [x] Aba do TikTok na tela de serviços conectados (pedido de 22/12/2026): perfil e vídeos da conta ligada
+- [x] Incluir o contêiner GTM-KLDBNVZX em todas as páginas, sem adicionar outra instalação direta do Analytics (pedido de 22/12/2026)
+
+- [ ] Produção nos conectores: formulários prontos com confirmação; criação real de rascunho, planilha, linhas, documento e compromisso não executada na conferência para não criar registros de teste nas contas do dono — depende da primeira confirmação dele
+
+- [ ] Resumo semanal do TikTok e concorrentes (22/12/2026): banco e servidor escritos; falta a tela na aba TikTok e o teste no navegador. Parado por falta de créditos.
+- [ ] Chave do Measurement Protocol do Analytics (22/12/2026): guardada como segredo; falta usar no servidor para enviar eventos.
+
+- [ ] Planilha GESTORSEU.COM (24/12/2026): plano de preço e lucro do delivery e custos da cozinha, para gestor e associados, com os dados da planilha; publicar depois.
+- [ ] PDV com os cardápios do Anota AI (24/12/2026): limpar os dados do PDV e incluir só os produtos dos catálogos do Rei das Marmitas (pedido.anota.ai/loja/rei-das-marmitas-quitana) e da Adega Brutus (pedido.anota.ai/loja/adega-brutus-1); aba Restaurante com ingredientes, preços e porções baseada nesses catálogos.
+- [ ] Modo escuro (26/12/2026): cores e botão de trocar escritos na página inicial e no topo das telas; ainda não conferido no navegador.
+- [ ] Limpeza do PDV (resposta do dono em 26/12/2026): apagar TUDO do PDV — produtos, vendas, caixa e fiado — antes de incluir os dois cardápios.
+- [ ] Cardápios no PDV (resposta do dono em 26/12/2026): cada produto dos dois cardápios entra com 100 no estoque; o dono acerta as quantidades reais depois.
+- [ ] Aba "Restaurante: cardápio" (26/12/2026): tela escrita, lendo do estoque os produtos dos dois cardápios; os arquivos dos cardápios (67 itens do Rei das Marmitas e 501 da Adega Brutus, com 100 de cada) foram preparados mas NÃO importados, e os 209 produtos antigos NÃO foram apagados. Parado por falta de créditos.
+- [ ] Resumo semanal do TikTok e concorrentes: tela escrita na aba TikTok; não conferida no navegador. Parado por falta de créditos.
+- [ ] Publicar em gestorseu.com — pedido do dono; não feito.
